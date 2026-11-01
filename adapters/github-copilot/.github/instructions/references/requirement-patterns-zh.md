@@ -53,7 +53,9 @@
 
 - 表达局部变量/过程变量时，使用全小写斜体字母，例如：*lateral speed*；
 - 表达全局变量/可标定变量时，使用全大写加粗字母，例如：**TIMEOUT THRESHOLD**；
-- 逻辑表达式 and、or、not、xor 应分别标记为 **AND**、**OR**、**NOT**、**XOR**。这些逻辑表达词不使用中文，除非用户要求；
+- 逻辑表达式 and、or、not、xor 仅在连接条件（布尔逻辑）时分别标记为 **AND**、**OR**、**NOT**、**XOR**，例如“每次复位 **OR** 重新上电后”。这些逻辑表达词不使用中文，除非用户要求；
+- 对物品、数据、取值、动作、测试步骤或可选项的普通罗列不属于逻辑表达式，使用中文“和 / 或”（两个动作之间可用“，并”），不保留英文、不加粗；
+- 判断方法：该词决定某个条件是否成立 → 逻辑词；只是列举 → 普通文字；
 - 关键词 true、false、active、inactive、activated、deactivated、suppressed、enabled、disabled、valid、invalid 应分别用全大写形式标记为 TRUE、FALSE、ACTIVE、INACTIVE、ACTIVATED、DEACTIVATE、SUPPRESSED、ENABLED、DISABLED、VALID、INVALID。若作者偏好使用中文，则可将这些关键词加粗并翻译为**真**、**假**、**已启用**、**已禁用**、**已激活**、**已退出**、**抑制**、**已退出**、**抑制**、**已启用**、**已禁用**、**有效**、**无效**；
 - 信号名应使用斜体，并将每个单词首字母大写，除非该单词是缩写。例如：*ACC Active State*、*Current Steering Angle*。若用户偏好使用中文，可使用中文名称加斜体，例如：*当前方向盘转向角度*
 
@@ -113,6 +115,24 @@
 
 - [Req-SWE-001]*摄像头状态* 为 INVALID，**OR**
 - [Req-SWE-002]*雷达状态* 为 INVALID。”
+
+### 示例 5（逻辑词只用于条件）
+
+欠佳写法：
+
+“ECU 应按诊断请求 **DID_DEBUG_STATE** 提供当前 LC **AND** 当前调试状态（ENABLED **OR** DISABLED）。”
+
+更好写法：
+
+“[Req-SWE-006]ECU 应按诊断请求 **DID_DEBUG_STATE** 提供当前 LC 和当前调试状态（ENABLED 或 DISABLED）。”
+
+这里的“和”并列两个数据项，“或”列出状态的可能取值，都不决定条件是否成立，因此使用普通中文，不加粗。
+
+逻辑条件（保留加粗）：
+
+“[Req-SWE-007]每次复位 **OR** 重新上电后，ECU 应将调试状态置为 DISABLED。”
+
+这里的 **OR** 定义触发条件：任一事件发生即满足条件。
 
 ## 处理缺失数据
 

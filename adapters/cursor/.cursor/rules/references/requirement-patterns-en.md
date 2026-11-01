@@ -54,7 +54,9 @@ Do not renumber existing IDs unless the user asks. New requirements should appen
 In all information and requirements, 
 - to express local variables/ process variables, use all lower case and italic letters, for example: "*lateral speed*".
 - to express gobal variables/ calibrateable variables, use all uppercase letters and Bold, for example: "**TIMEOUT THRESHOLD**"
-- The logic expressons "and, or, not, xor" shall be marked as "**AND**", "**OR**", "**NOT**", and "**XOR**", respectively.
+- The logic operators "and, or, not, xor" shall be marked as "**AND**", "**OR**", "**NOT**" and "**XOR**" only where they combine conditions (Boolean logic), for example "after every reset **OR** power cycle".
+- A plain enumeration of items, data, values, actions, test steps or alternatives is not a logic expression. Write it with plain "and" / "or", without bold.
+- Test: if the word decides whether a condition is fulfilled, it is a logic operator; if it only lists things, it is plain text.
 - The keywords expresson "true, false,active, inactive, activated, deactivated, suppressed, enabled, disabled, valid, invalid" shall be marked all upper letters as "TRUE", "FALSE", "ACTIVE", "INACTIVE", "ACTIVATED", "DEACTIVATED", "SUPPRESSED", "ENABLED", "DISABLED", "VALID" and "INVALID" respectively.
 - The signal name shall use italic with each first letter in a word in uppercase (unless the word is an acronym), for example: "*ACC Active State*" ,"*Steering Angle*"
 
@@ -115,6 +117,24 @@ Better:
 - [Req-SWE-001]*Camera Status* is invalid， **OR**
 - [Req-SWE-002]*Radar Status* is invalid. "
 
+
+### Example 5 (Logic words only for conditions)
+
+Weak:
+
+"The ECU shall provide the current LC **AND** the current debug state (ENABLED **OR** DISABLED) on diagnostic request **DID_DEBUG_STATE**."
+
+Better:
+
+"[Req-SWE-006]The ECU shall provide the current LC and the current debug state (ENABLED or DISABLED) on the diagnostic request **DID_DEBUG_STATE**."
+
+Here "and" joins two data items and "or" lists the possible values. Neither decides whether a condition is fulfilled, so both stay plain.
+
+Logic condition (keep bold):
+
+"[Req-SWE-007]The ECU shall set the debug state to DISABLED after every reset **OR** power cycle."
+
+Here **OR** defines the trigger: either event fulfils the condition.
 
 ## Handling Missing Data
 

@@ -9,7 +9,7 @@ Use these instructions when the user asks to draft, rewrite, review, decompose, 
 - Separate information from requirements. Rationale, examples, repeated context, diagrams, and verification notes are information, not normative requirement text.
 - Prefer positively defined requirements: describe when the system shall perform the required behavior; avoid defining behavior by negating the opposite condition.
 - Use named static variables instead of hard-coded numbers. Put missing values in a variable table as `TBD`.
-- Use explicit `AND`, `OR`, `NOT`, and `XOR` for compound logic.
+- Use bold `AND`, `OR`, `NOT`, and `XOR` only for Boolean conditions. Plain enumerations of items, data, values, actions, test steps, or alternatives use plain "and" / "or" (Chinese 和 / 或; use ，并 between actions).
 
 ## Requirement Principles
 

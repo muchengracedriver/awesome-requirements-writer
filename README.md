@@ -1,5 +1,5 @@
 # Awesome Requirements Writer
-v0.2.0
+v1.0.0
 
 [![npm version](https://img.shields.io/npm/v/awesome-requirements-writer?label=npm)](https://www.npmjs.com/package/awesome-requirements-writer)
 [![npm downloads](https://img.shields.io/npm/dm/awesome-requirements-writer?label=downloads)](https://www.npmjs.com/package/awesome-requirements-writer)

@@ -8,7 +8,7 @@ Use these instructions when drafting, rewriting, reviewing, decomposing, or form
 - Prefer positively defined requirements: describe when the system shall perform the required behavior; avoid defining behavior by negating the opposite condition.
 - Avoid magic numbers. Use named static variables and put missing values in a variable table as `TBD`.
 - Make requirements directly testable: inputs must be controllable and outputs observable.
-- Use explicit `AND`, `OR`, `NOT`, and `XOR` for compound logic.
+- Use bold `AND`, `OR`, `NOT`, and `XOR` only for Boolean conditions. Plain enumerations of items, data, values, actions, test steps, or alternatives use plain "and" / "or" (Chinese 和 / 或; use ，并 between actions).
 - Use stable IDs such as `SYS-001`, `SWE-001`, and `HW-001`; do not renumber existing IDs unless asked.
 - For information, use `[Info] <information body>`.
 - For requirements, use `[Req <ID>] <requirement body> | <acceptance criteria>`.

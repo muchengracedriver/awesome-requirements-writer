@@ -15,7 +15,7 @@ Turn engineering intent into requirements that can be designed, reviewed, implem
 A strong requirement is:
 
 - **Clean and direct:** include only necessary normative or definitional content in the requirement statement, no rationale content. 
-- **Unambiguous:** avoid subjective terms, vague modifiers, and implicit Boolean logic; use explicit `AND` / `OR` for compound conditions.
+- **Unambiguous:** avoid subjective terms, vague modifiers, and implicit Boolean logic; use explicit `AND` / `OR` for compound conditions only; plain enumerations use plain "and" / "or" (Chinese 和 / 或).
 - **Atomic:** assign one requirement ID to one indivisible obligation, condition, or behavior.
 - **Positively defined:** describe when the system shall perform the required behavior; avoid defining behavior by negating the opposite condition.
 - **No magic numbers:** all static numbers shall be expressed by a static variable name with a table of all static variables with its real engineering value.
